@@ -1,29 +1,33 @@
 # New machine setup
 
-This is a list of things to do when setting up a new machine
+1. In Setup Assistant, sign in to your Apple Account and turn on FileVault.
+2. Clone this repo and run the setup script:
 
-# macOS
+   ```bash
+   git clone https://github.com/mattcarrollcode/scripts.git ~/dev/scripts
+   ~/dev/scripts/new-machine-setup/bootstrap.sh
+   ```
 
-## Apps
-* OBS: https://obsproject.com/
-* VS Code: https://code.visualstudio.com/download
-  * Launch from command line: https://code.visualstudio.com/docs/setup/mac#_launching-from-the-command-line
-* VLC: https://www.videolan.org/vlc/
-* Chrome: https://www.google.com/chrome/dr/download/
-* iTerm: https://iterm2.com/downloads.html
-* Signal desktop: https://signal.org/en/download/
-* Sublime text: https://www.sublimetext.com/download
+3. Open a new terminal. If the script saved a `~/.zshrc.backup-*` file, move any secrets from it
+   into `~/.zshrc.local`, then delete the backup.
+4. Set your Git identity:
 
-## Tools
-* brew.sh
-  * pyenv: `brew install pyenv`
-    * install latest version of Python: `pyenv install 3:latest`
-* [nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
-  * latest node LTS: `nvm install --lts`
-* Tool to let you use different scrolling behaviors for mouse wheels and trackpads: https://github.com/ther0n/UnnaturalScrollWheels
-* Rectangle window manager: https://rectangleapp.com/
-* Maccy, clipboard manager: https://github.com/p0deje/Maccy#install
-* Use TouchID for sudo: https://sixcolors.com/post/2020/11/quick-tip-enable-touch-id-for-sudo/
+   ```bash
+   git config --global user.name "Your Name"
+   git config --global user.email "you@example.com"
+   ```
 
-## dot files
-use [zshrc](zshrc) as the basis for your `~/.zshrc` file.
+5. Run `gh auth login`.
+6. Sign in to 1Password, Tailscale, Claude (the app, and `claude` in a terminal) and Signal.
+7. Grant Accessibility access to Rectangle, Maccy, LinearMouse and DockDoor.
+8. In LinearMouse, turn on natural scrolling for the trackpad and reverse scrolling for the mouse.
+9. Install Xcode from the App Store, then run:
+
+   ```bash
+   sudo xcode-select -s /Applications/Xcode.app
+   sudo xcodebuild -license accept
+   xcodebuild -runFirstLaunch
+   xcodebuild -downloadPlatform iOS
+   ```
+
+10. In Xcode → Settings → Accounts, sign in to your developer account.

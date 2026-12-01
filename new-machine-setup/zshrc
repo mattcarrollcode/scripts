@@ -1,17 +1,10 @@
-# Custom prompt
-export PROMPT='%(?.🦉.☠️ ?%?)%f %B%F{240}%1~%f%b %# '
+export PROMPT='%(?.🦉.☠️ ?%?)%f %B%F{240}%1~%f%b $ '
 
-# Sublime Text 4 alias
-alias subl="'/Applications/Sublime Text.app/Contents/SharedSupport/bin/subl'"
+eval "$(/opt/homebrew/bin/brew shellenv)"
 
-# Add brew to path
-export PATH="/opt/homebrew/bin:$PATH"
-export PATH="/opt/homebrew/sbin:$PATH"
+[ -f "$HOME/.cargo/env" ] && . "$HOME/.cargo/env"
 
-# Initialize pyenv (Python versioning tool)
-eval "$(pyenv init -)"
+export PATH="$HOME/.local/bin:$PATH"
 
-# Add nvm to path
-export NVM_DIR="$HOME/.nvm"
-  [ -s "/opt/homebrew/opt/nvm/nvm.sh" ] && \. "/opt/homebrew/opt/nvm/nvm.sh"  # This loads nvm
-  [ -s "/opt/homebrew/opt/nvm/etc/bash_completion.d/nvm" ] && \. "/opt/homebrew/opt/nvm/etc/bash_completion.d/nvm"  # This loads nvm bash_completion
+# Secrets and machine-specific settings; not in this repo.
+[ -f "$HOME/.zshrc.local" ] && . "$HOME/.zshrc.local"
