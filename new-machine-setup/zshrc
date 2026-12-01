@@ -1,39 +1,13 @@
-# ~/.zshrc — managed by github.com/mattcarrollcode/scripts (new-machine-setup/zshrc).
-# bootstrap.sh symlinks this file. Put secrets and machine-specific lines in
-# ~/.zshrc.local, which is sourced at the end and never committed.
-
-# Prompt: owl on success, skull and exit code on failure
 export PROMPT='%(?.🦉.☠️ ?%?)%f %B%F{240}%1~%f%b $ '
 
-# Homebrew
-if [ -x /opt/homebrew/bin/brew ]; then
-  eval "$(/opt/homebrew/bin/brew shellenv)"
-fi
+eval "$(/opt/homebrew/bin/brew shellenv)"
 
-# Completions (includes gh and other Homebrew-installed completions)
-autoload -Uz compinit && compinit
-
-# Editors
-export PATH="$PATH:/Applications/Visual Studio Code.app/Contents/Resources/app/bin"
-alias subl="'/Applications/Sublime Text.app/Contents/SharedSupport/bin/subl'"
-
-# Node (nvm)
 export NVM_DIR="$HOME/.nvm"
-[ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"
-[ -s "$NVM_DIR/bash_completion" ] && \. "$NVM_DIR/bash_completion"
+[ -s "$NVM_DIR/nvm.sh" ] && . "$NVM_DIR/nvm.sh"
 
-# pnpm
-export PNPM_HOME="$HOME/Library/pnpm"
-case ":$PATH:" in
-  *":$PNPM_HOME:"*) ;;
-  *) export PATH="$PNPM_HOME:$PATH" ;;
-esac
-
-# Rust (rustup)
 [ -f "$HOME/.cargo/env" ] && . "$HOME/.cargo/env"
 
-# User-installed CLIs (Claude Code, uv tools)
 export PATH="$HOME/.local/bin:$PATH"
 
-# Secrets and machine-specific settings (API tokens, gcloud, etc.)
+# Secrets and machine-specific settings; not in this repo.
 [ -f "$HOME/.zshrc.local" ] && . "$HOME/.zshrc.local"

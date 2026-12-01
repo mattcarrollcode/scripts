@@ -1,33 +1,27 @@
-# Shared by every Mac. Machine-specific extras live in Brewfile.<role>.
-# Check what's missing without installing anything:
-#   brew bundle check --verbose --file=Brewfile
-
-# Command line
 brew "gh"
 brew "git"
 brew "git-lfs"
 brew "jq"
+brew "mosh"
 brew "ripgrep"
+brew "tmux"
 brew "tree"
-brew "uv"          # Python versions and venvs (replaces pyenv)
+brew "uv"
 brew "pnpm"
 brew "xcodegen"
-
-# Media and documents
+brew "xcodes"
 brew "exiftool"
 brew "ffmpeg"
 brew "imagemagick"
 brew "qpdf"
 brew "yt-dlp"
 
-# Apps
 cask "1password"
 cask "1password-cli"
 cask "claude"
 cask "dockdoor"
-cask "firefox"
 cask "google-chrome"
-cask "linearmouse"   # per-device scroll direction (replaces UnnaturalScrollWheels)
+cask "linearmouse"
 cask "maccy"
 cask "rectangle"
 cask "signal"
@@ -35,4 +29,3 @@ cask "sublime-text"
 cask "tailscale-app"
 cask "visual-studio-code"
 cask "vlc"
-cask "zed"

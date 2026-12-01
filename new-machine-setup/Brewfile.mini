@@ -1,5 +1,0 @@
-# Mac Mini: always-on kitchen computer and headless dev box.
-
-brew "mosh"     # SSH that survives sleep and network changes (laptop/phone -> Mini)
-brew "tmux"     # keeps Claude and build sessions alive between connections
-brew "xcodes"   # install and switch Xcode versions from the command line
