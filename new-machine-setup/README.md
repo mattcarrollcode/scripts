@@ -21,11 +21,10 @@
 6. Sign in to 1Password, Tailscale, Claude (the app, and `claude` in a terminal) and Signal.
 7. Grant Accessibility access to Rectangle, Maccy, LinearMouse and DockDoor.
 8. In LinearMouse, turn on natural scrolling for the trackpad and reverse scrolling for the mouse.
-9. Install Xcode:
+9. Install Xcode from the App Store, then run:
 
    ```bash
-   xcodes install --latest
-   sudo xcode-select -s /Applications/Xcode-*.app
+   sudo xcode-select -s /Applications/Xcode.app
    sudo xcodebuild -license accept
    xcodebuild -runFirstLaunch
    xcodebuild -downloadPlatform iOS
