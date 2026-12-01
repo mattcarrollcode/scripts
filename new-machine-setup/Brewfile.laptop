@@ -1,0 +1,13 @@
+# MacBook Pro only: tools for projects that don't run on the Mini.
+
+tap "runpod/runpodctl"
+tap "xykong/tap"
+
+brew "awscli"
+brew "cocoapods"
+brew "espeak-ng"
+brew "runpod/runpodctl/runpodctl"
+brew "whisper.cpp"
+
+cask "fluidvoice"
+cask "xykong/tap/flux-markdown"
