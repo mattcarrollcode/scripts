@@ -32,14 +32,6 @@ chmod 600 "$HOME/.zshrc.local"
 git config --global init.defaultBranch main
 git lfs install
 
-# Node (nvm + latest LTS)
-if [ ! -s "$HOME/.nvm/nvm.sh" ]; then
-  curl -fsSL https://raw.githubusercontent.com/nvm-sh/nvm/v0.41.0/install.sh | PROFILE=/dev/null bash
-fi
-# shellcheck source=/dev/null
-. "$HOME/.nvm/nvm.sh" --no-use
-nvm install --lts
-
 # Rust
 if [ ! -x "$HOME/.cargo/bin/rustup" ]; then
   curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh -s -- -y --no-modify-path

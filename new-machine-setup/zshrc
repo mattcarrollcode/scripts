@@ -2,9 +2,6 @@ export PROMPT='%(?.🦉.☠️ ?%?)%f %B%F{240}%1~%f%b $ '
 
 eval "$(/opt/homebrew/bin/brew shellenv)"
 
-export NVM_DIR="$HOME/.nvm"
-[ -s "$NVM_DIR/nvm.sh" ] && . "$NVM_DIR/nvm.sh"
-
 [ -f "$HOME/.cargo/env" ] && . "$HOME/.cargo/env"
 
 export PATH="$HOME/.local/bin:$PATH"

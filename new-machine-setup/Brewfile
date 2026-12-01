@@ -1,11 +1,9 @@
 brew "gh"
 brew "git"
 brew "git-lfs"
-brew "jq"
+brew "mosh"
+brew "tmux"
 brew "uv"
-brew "xcodegen"
-brew "ffmpeg"
-brew "yt-dlp"
 
 cask "1password"
 cask "1password-cli"
